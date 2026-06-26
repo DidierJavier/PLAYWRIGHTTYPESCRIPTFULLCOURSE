@@ -1,0 +1,12 @@
+{
+  "Module1TestData": [
+    {
+      "searchKeyword": "Admin",
+      "expectedErrorText": "This page appears when Google"
+    },
+    {
+      "searchKeyword": "TypeScript playwright",
+      "expectedErrorText": "This page appears when Google"
+    }
+  ]
+}

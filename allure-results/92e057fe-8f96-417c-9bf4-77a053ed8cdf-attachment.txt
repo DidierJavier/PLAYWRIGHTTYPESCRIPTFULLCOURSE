@@ -1,0 +1,20 @@
+POST API Response : {
+  "bookingid": 2015,
+  "booking": {
+    "firstname": "Nicole",
+    "lastname": "Bartell",
+    "totalprice": 5791,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2025-01-25",
+      "checkout": "2025-01-27"
+    },
+    "additionalneeds": "breakfast"
+  }
+}
+Booking Id : 2015
+GET API Response : [
+  {
+    "bookingid": 2015
+  }
+]

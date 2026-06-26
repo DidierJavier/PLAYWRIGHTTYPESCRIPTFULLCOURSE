@@ -1,0 +1,26 @@
+POST API Response : {
+  "bookingid": 4639,
+  "booking": {
+    "firstname": "Pasquale",
+    "lastname": "Stoltenberg",
+    "totalprice": 4017,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2025-01-25",
+      "checkout": "2025-01-27"
+    },
+    "additionalneeds": "breakfast"
+  }
+}
+Booking Id : 4639
+GET API Response : {
+  "firstname": "Pasquale",
+  "lastname": "Stoltenberg",
+  "totalprice": 4017,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2025-01-25",
+    "checkout": "2025-01-27"
+  },
+  "additionalneeds": "breakfast"
+}

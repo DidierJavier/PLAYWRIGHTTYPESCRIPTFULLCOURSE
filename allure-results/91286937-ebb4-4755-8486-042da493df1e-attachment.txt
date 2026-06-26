@@ -1,0 +1,6 @@
+Global before is running...
+🔍 Buscando: Admin
+✅ Validado: This page appears when Google
+🔍 Buscando: TypeScript playwright
+✅ Validado: This page appears when Google
+Global afterEach is running...

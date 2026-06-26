@@ -1,0 +1,12 @@
+[
+  {
+    "username": "Admin",
+    "password": "admin123",
+    "expectedTitle": "OrangeHRM"
+  },
+  {
+    "username": "User1",
+    "password": "password1",
+    "expectedTitle": "OrangeHRM"
+  }
+]

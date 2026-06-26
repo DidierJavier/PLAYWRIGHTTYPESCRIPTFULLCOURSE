@@ -1,0 +1,3 @@
+username,password,expectedTitle
+Admin,admin123,OrangeHRM
+User1,password1,OrangeHRM

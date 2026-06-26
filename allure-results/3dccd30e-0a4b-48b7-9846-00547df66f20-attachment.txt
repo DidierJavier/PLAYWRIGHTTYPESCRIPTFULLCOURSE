@@ -1,0 +1,39 @@
+POST API Response : {
+  "bookingid": 2644,
+  "booking": {
+    "firstname": "Naomie",
+    "lastname": "Medhurst",
+    "totalprice": 9255,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2025-01-25",
+      "checkout": "2025-01-27"
+    },
+    "additionalneeds": "breakfast"
+  }
+}
+Booking Id : 2644
+GET API Response : {
+  "firstname": "Naomie",
+  "lastname": "Medhurst",
+  "totalprice": 9255,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2025-01-25",
+    "checkout": "2025-01-27"
+  },
+  "additionalneeds": "breakfast"
+}
+Token : af34a21fb0a1c99
+PATCH API Response : {
+  "firstname": "Testers Talk",
+  "lastname": "Medhurst",
+  "totalprice": 9255,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2025-01-25",
+    "checkout": "2025-01-27"
+  },
+  "additionalneeds": "breakfast"
+}
+DELETE API Response : Created

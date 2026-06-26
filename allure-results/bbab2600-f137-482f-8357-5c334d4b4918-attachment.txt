@@ -1,0 +1,38 @@
+POST API Response : {
+  "bookingid": 2437,
+  "booking": {
+    "firstname": "Alma",
+    "lastname": "Erdman",
+    "totalprice": 1621,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2025-01-25",
+      "checkout": "2025-01-27"
+    },
+    "additionalneeds": "breakfast"
+  }
+}
+Booking Id : 2437
+GET API Response : {
+  "firstname": "Alma",
+  "lastname": "Erdman",
+  "totalprice": 1621,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2025-01-25",
+    "checkout": "2025-01-27"
+  },
+  "additionalneeds": "breakfast"
+}
+Token : 713c8537ab184b5
+PATCH API Response : {
+  "firstname": "Testers Talk",
+  "lastname": "Erdman",
+  "totalprice": 1621,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2025-01-25",
+    "checkout": "2025-01-27"
+  },
+  "additionalneeds": "breakfast"
+}
